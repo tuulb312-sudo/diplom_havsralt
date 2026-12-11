@@ -64,4 +64,12 @@
 | [app-recovery-server-spec.png](05-disaster-recovery/app-recovery-server-spec.png) | Сэргээх серверийн үзүүлэлт |
 | [app-recovery-server-network.png](05-disaster-recovery/app-recovery-server-network.png) | Сэргээх серверийн сүлжээний тохиргоо, холболтын шалгалт |
 
+### Bash скриптийн зургууд
 
+[Директорыг нээх](06-scripts/)
+
+| Зураг | Тайлбар |
+|---|---|
+| [restic-backup.png](06-scripts/restic-backup.png) | Restic — нөөцлөх скрипт |
+
+Бусад гурван скриптийн зураг, бүрэн эх кодыг нэмж байршуулна.
