@@ -39,8 +39,8 @@
 
 | Зураг | Тайлбар |
 |---|---|
-| [app-borg-flock.png](03-automation/app-borg-flock.png) | BorgBackup — давхар гүйцэтгэлээс сэргийлэх түгжээний шалгалт |
-| [app-restic-flock.png](03-automation/app-restic-flock.png) | Restic — давхар гүйцэтгэлээс сэргийлэх түгжээний шалгалт |
+| [app-borg-flock.png](03-automation/app-borg-flock.png) | BorgBackup — давхар ажиллуулахаас сэргийлэх түгжээний шалгалт |
+| [app-restic-flock.png](03-automation/app-restic-flock.png) | Restic — давхар ажиллуулахаас сэргийлэх түгжээний шалгалт |
 | [app-retention-five.png](03-automation/app-retention-five.png) | Сүүлийн таван нөөцийг хадгалах бодлогын үр дүн |
 | [app-borg-retention-log.png](03-automation/app-borg-retention-log.png) | BorgBackup — хадгалалтын бодлогын лог бүртгэл |
 | [app-restic-retention-log.png](03-automation/app-restic-retention-log.png) | Restic — хадгалалтын бодлогын лог бүртгэл |
