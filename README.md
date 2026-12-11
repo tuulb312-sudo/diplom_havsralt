@@ -64,10 +64,4 @@
 | [app-recovery-server-spec.png](05-disaster-recovery/app-recovery-server-spec.png) | Сэргээх серверийн үзүүлэлт |
 | [app-recovery-server-network.png](05-disaster-recovery/app-recovery-server-network.png) | Сэргээх серверийн сүлжээний тохиргоо, холболтын шалгалт |
 
-## Bash скрипт
 
-Нөөцлөх, хадгалалтын бодлого хэрэгжүүлэх скриптийн зураг, бүрэн эх кодыг цаашид нэмнэ.
-
-## Ангилаагүй зураг
-
-[image.png](image.png) — агуулгыг нэмж нягтлах зураг.
