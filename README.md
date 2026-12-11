@@ -70,9 +70,8 @@
 
 | Зураг | Тайлбар |
 |---|---|
-| [borg-backup.png](06-scripts/borg-backup.png) | BorgBackup — нөөцлөх скриптийн эхний хэсэг |
+| [borg-backup.png](06-scripts/borg-backup.png) | BorgBackup — нөөцлөх скрипт |
 | [restic-backup.png](06-scripts/restic-backup.png) | Restic — нөөцлөх скрипт |
 | [borg-maintenance.png](06-scripts/borg-maintenance.png) | BorgBackup — хадгалалтын бодлого хэрэгжүүлэх скрипт |
 | [restic-maintenance.png](06-scripts/restic-maintenance.png) | Restic — хадгалалтын бодлого хэрэгжүүлэх скрипт |
 
-Скриптийн бүрэн эх кодыг дараа нь тусад нь байршуулна.
