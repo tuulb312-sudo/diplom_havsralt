@@ -53,7 +53,7 @@
 |---|---|
 | [app-t7-modified-files.png](04-file-modification/app-t7-modified-files.png) | Өөрчлөлт оруулсан файлын бүртгэл |
 | [app-t7-storage-stats.png](04-file-modification/app-t7-storage-stats.png) | Өөрчлөлтийн дараах хадгалсан өгөгдлийн хэмжээ |
-| [app-t7-verify.png](04-file-modification/app-t7-verify.png) | Сэргээсэн файлын бүрэн бүтэн байдлын шалгалт |
+| [app-t7-verify.png](04-file-modification/app-t7-verify.png) | Сэргээсэн файлын бүрэн бүтэн байдлыг шалгах |
 
 ### Үндсэн серверийн доголдлын туршилт
 
@@ -72,11 +72,11 @@
 |---|---|
 | [borg-backup.png](06-scripts/borg-backup.png) | BorgBackup — нөөцлөх скриптийн эхний хэсэг |
 | [borg-backup-2.png](06-scripts/borg-backup-2.png) | BorgBackup — нөөцлөх скриптийн үргэлжлэл |
-| [borg_backup.sh](06-scripts/borg_backup.sh) | BorgBackup — хоёр зургаас нэгтгэсэн Bash эх код |
+| [borg_backup.sh](06-scripts/borg_backup.sh) | BorgBackup — Bash эх код |
 | [restic-backup.png](06-scripts/restic-backup.png) | Restic — нөөцлөх скрипт |
 | [restic_backup.sh](06-scripts/restic_backup.sh) | Restic — нөөцлөх скриптийн эх код |
-| [borg-maintenance.png](06-scripts/borg-maintenance.png) | BorgBackup — хадгалалтын бодлого хэрэгжүүлэх скрипт |
-| [borg_maintenance.sh](06-scripts/borg_maintenance.sh) | BorgBackup — хадгалалтын бодлого хэрэгжүүлэх скриптийн эх код |
-| [restic-maintenance.png](06-scripts/restic-maintenance.png) | Restic — хадгалалтын бодлого хэрэгжүүлэх скрипт |
-| [restic_maintenance.sh](06-scripts/restic_maintenance.sh) | Restic — хадгалалтын бодлого хэрэгжүүлэх скриптийн эх код |
+| [borg-maintenance.png](06-scripts/borg-maintenance.png) | BorgBackup — хадгалах бодлого хэрэгжүүлэх скрипт |
+| [borg_maintenance.sh](06-scripts/borg_maintenance.sh) | BorgBackup — хадгалах бодлого хэрэгжүүлэх скриптийн эх код |
+| [restic-maintenance.png](06-scripts/restic-maintenance.png) | Restic — хадгалах бодлого хэрэгжүүлэх скрипт |
+| [restic_maintenance.sh](06-scripts/restic_maintenance.sh) | Restic — хадгалах бодлого хэрэгжүүлэх скриптийн эх код |
 
