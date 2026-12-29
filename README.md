@@ -74,6 +74,9 @@
 | [borg-backup-2.png](06-scripts/borg-backup-2.png) | BorgBackup — нөөцлөх скриптийн үргэлжлэл |
 | [borg_backup.sh](06-scripts/borg_backup.sh) | BorgBackup — хоёр зургаас нэгтгэсэн Bash эх код |
 | [restic-backup.png](06-scripts/restic-backup.png) | Restic — нөөцлөх скрипт |
+| [restic_backup.sh](06-scripts/restic_backup.sh) | Restic — нөөцлөх скриптийн эх код |
 | [borg-maintenance.png](06-scripts/borg-maintenance.png) | BorgBackup — хадгалалтын бодлого хэрэгжүүлэх скрипт |
+| [borg_maintenance.sh](06-scripts/borg_maintenance.sh) | BorgBackup — хадгалалтын бодлого хэрэгжүүлэх скриптийн эх код |
 | [restic-maintenance.png](06-scripts/restic-maintenance.png) | Restic — хадгалалтын бодлого хэрэгжүүлэх скрипт |
+| [restic_maintenance.sh](06-scripts/restic_maintenance.sh) | Restic — хадгалалтын бодлого хэрэгжүүлэх скриптийн эх код |
 
